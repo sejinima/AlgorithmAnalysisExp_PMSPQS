@@ -117,7 +117,7 @@ for s in ("sorted", "equal"):
 with open("tables.html", "w", encoding="utf-8") as f:
     f.write("<html><meta charset='utf-8'><style>body{font-family:Arial;margin:24px}"
             "table{border-collapse:collapse}td,th{border:1px solid #999;padding:3px 8px;text-align:right}"
-            "th{background:#eee}</style><body><p>Copy a table and paste it into Google Docs.</p>")
+            "th{background:#eee}</style><body><p>Complete analysis</p>")
     for title, tab in tables:
         f.write(f"<h3>{title}</h3>" + tab.to_html(index=False))
     f.write("</body></html>")
