@@ -1,0 +1,142 @@
+<html><meta charset='utf-8'><style>body{font-family:Arial;margin:24px}table{border-collapse:collapse}td,th{border:1px solid #999;padding:3px 8px;text-align:right}th{background:#eee}</style><body><p>Copy a table and paste it into Google Docs.</p><h3>Running time vs. input size, random keys (median, ms)</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>n</th>
+      <th>PMS, p=1 (ms)</th>
+      <th>PMS, p=16 (ms)</th>
+      <th>PQS, p=1 (ms)</th>
+      <th>PQS, p=16 (ms)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2^16</td>
+      <td>4.8</td>
+      <td>1.5</td>
+      <td>3.5</td>
+      <td>1.2</td>
+    </tr>
+    <tr>
+      <td>2^18</td>
+      <td>20.8</td>
+      <td>5.0</td>
+      <td>15.3</td>
+      <td>3.5</td>
+    </tr>
+    <tr>
+      <td>2^20</td>
+      <td>91.7</td>
+      <td>17.5</td>
+      <td>67.4</td>
+      <td>12.5</td>
+    </tr>
+    <tr>
+      <td>2^22</td>
+      <td>406.6</td>
+      <td>76.1</td>
+      <td>289.2</td>
+      <td>57.9</td>
+    </tr>
+    <tr>
+      <td>2^24</td>
+      <td>1833.1</td>
+      <td>323.2</td>
+      <td>1320.4</td>
+      <td>229.0</td>
+    </tr>
+  </tbody>
+</table><h3>Speedup, random keys, n = 2^24</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>p</th>
+      <th>PMS (ms)</th>
+      <th>PMS speedup</th>
+      <th>PQS (ms)</th>
+      <th>PQS speedup</th>
+      <th>theoretical range</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>1881.8</td>
+      <td>1.00</td>
+      <td>1324.2</td>
+      <td>1.00</td>
+      <td>0.92 – 1.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>992.4</td>
+      <td>1.90</td>
+      <td>713.6</td>
+      <td>1.86</td>
+      <td>1.71 – 2.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>604.6</td>
+      <td>3.11</td>
+      <td>410.1</td>
+      <td>3.23</td>
+      <td>3.00 – 4.00</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>422.3</td>
+      <td>4.46</td>
+      <td>263.0</td>
+      <td>5.04</td>
+      <td>4.80 – 8.00</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>302.8</td>
+      <td>6.21</td>
+      <td>225.6</td>
+      <td>5.87</td>
+      <td>6.86 – 12.00</td>
+    </tr>
+  </tbody>
+</table><h3>Running time vs. input type, p = 16 (median, ms)</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>n</th>
+      <th>random, PMS (ms)</th>
+      <th>random, PQS (ms)</th>
+      <th>sorted, PMS (ms)</th>
+      <th>sorted, PQS (ms)</th>
+      <th>equal, PMS (ms)</th>
+      <th>equal, PQS (ms)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2^14</td>
+      <td>0.92</td>
+      <td>0.53</td>
+      <td>0.36</td>
+      <td>78.51</td>
+      <td>0.26</td>
+      <td>76.63</td>
+    </tr>
+    <tr>
+      <td>2^15</td>
+      <td>0.79</td>
+      <td>0.73</td>
+      <td>0.30</td>
+      <td>316.78</td>
+      <td>0.34</td>
+      <td>313.11</td>
+    </tr>
+    <tr>
+      <td>2^16</td>
+      <td>1.49</td>
+      <td>0.97</td>
+      <td>0.47</td>
+      <td>1224.24</td>
+      <td>0.50</td>
+      <td>1247.98</td>
+    </tr>
+  </tbody>
+</table></body></html>
